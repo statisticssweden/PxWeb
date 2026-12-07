@@ -133,6 +133,7 @@
     <PackageReference Include="System.DirectoryServices.Protocols">
       <Version>10.0.15</Version>
     </PackageReference>
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
     <PackageReference Include="System.Memory.Data">
       <Version>10.0.15</Version>
     </PackageReference>
